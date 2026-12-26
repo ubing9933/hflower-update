@@ -1,7 +1,7 @@
 {
-    "code":  7,
-    "name":  "1.6",
-    "notes":  "앱 안에서 새 버전을 바로 설치할 수 있습니다.",
-    "file":  "HFlowerPos-1.6.apk",
-    "sha256":  "528f7b2942f4903b8fa44d849a68f67ddcda626e83c150cdfbe4f36b0e521a8b"
+    "code":  8,
+    "name":  "1.7",
+    "notes":  "화면이 새로워졌어요. 이제 카드, 현금, 계좌이체를 누르면 바로 저장돼요.",
+    "file":  "HFlowerPos-1.7.apk",
+    "sha256":  "4f37b39c4637b6a7265c8bc0e6fbcf07c77fbe94b700a5c7039403eb82ac838f"
 }
