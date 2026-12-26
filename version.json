@@ -1,7 +1,7 @@
 {
-    "code":  8,
-    "name":  "1.7",
-    "notes":  "화면이 새로워졌어요. 이제 카드, 현금, 계좌이체를 누르면 바로 저장돼요.",
-    "file":  "HFlowerPos-1.7.apk",
-    "sha256":  "4f37b39c4637b6a7265c8bc0e6fbcf07c77fbe94b700a5c7039403eb82ac838f"
+    "code":  10,
+    "name":  "1.9",
+    "notes":  "가게 가격표가 들어갔어요. 상품을 누르고 가격을 고르거나 금액을 직접 넣을 수 있어요. 화면도 꺼지지 않아요.",
+    "file":  "HFlowerPos-1.9.apk",
+    "sha256":  "e9512e8efd87bbafe899d0cdc77b8a31a98e7380c745118ab32e38e505cb335c"
 }
